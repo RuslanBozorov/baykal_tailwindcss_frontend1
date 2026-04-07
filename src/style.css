@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme{
+    --color-myColor:#2F70D9;
+    --color-myColor2:#686868;
+    --font-myFont:"Open Sans", sans-serif;
+    --font-lora:"Lora", serif
+}
+
+.link{
+    @apply font-myFont text-myColor2 font-normal tracking-wide
+}
+
+.extra::after{
+    content: url(./images/Выделение.png);
+    display: flex;
+    margin-left: -14px;
+    height: 9px;
+    width: 97px;
+}
+
+.btn_shadow{
+    box-shadow: 5px 5px 15px 0px #0000001A;
+}
+
